@@ -1,7 +1,10 @@
-a="selenium"
+def replace():
+    a="selenium"
 
-length = 0
-for i in a:
-    length+=1
+    length = 0
+    for i in a:
+        length+=1
 
-print(length)
+    print(length)
+
+replace()
